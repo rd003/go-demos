@@ -1,0 +1,28 @@
+@base_url = http://localhost:8080/users
+
+GET {{base_url}}
+
+### GET by id
+GET {{base_url}}/2
+
+### CREATE
+POST {{base_url}}
+Content-Type: application/json
+
+{
+    "name":"John Snow",
+    "email":"john@example.com"
+}
+
+### PUT
+PUT {{base_url}}/2
+Content-Type: application/json
+
+{
+    "id":2,
+    "name":"John Doe",
+    "email":"john@example.com"
+}
+
+### DELETE
+DELETE {{base_url}}/2
