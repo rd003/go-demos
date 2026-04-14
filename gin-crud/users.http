@@ -1,0 +1,20 @@
+@base_url = http://localhost:8080/api/v1/users
+
+GET {{base_url}}
+
+### GET
+GET {{base_url}}/4
+
+###
+PUT {{base_url}}/4
+Content-Type: application/json
+
+{
+    "id":4,
+    "name":"Mohn Singh",
+    "email":"mohan@exampl.com",
+    "age":38
+}
+
+###
+DELETE {{base_url}}/5
